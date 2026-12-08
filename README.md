@@ -37,4 +37,4 @@ Ein Tampermonkey-Userscript für die Kaltura-Videogalerie in Moodle (`mycampus-c
 
 ## Haftungsausschluss
 
-Dies ist ein inoffizielles Community-Skript von Studierenden für Studierende und steht in keiner offiziellen Verbindung zur IU Internationale Hochschule. Nutzung auf eigene Gefahr.
+Dies ist ein inoffizielles Community-Skript von Studierenden für Studierende und steht in keiner offiziellen Verbindung zur IU Internationale Hochschule.
