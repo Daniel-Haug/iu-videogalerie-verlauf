@@ -13,7 +13,7 @@ A Tampermonkey userscript for the Kaltura video gallery in Moodle (`mycampus-cla
   - **DE / EN Language Toggle (`Language: DE` / `Language: EN`):** Switch the script's UI labels between German and English directly inside the history modal, with your selection saved and synchronized across tabs and frames. 
 <br />
   <img width="486" height="900" alt="Fortschritt-text" src="https://github.com/user-attachments/assets/25f15baa-db0d-4e32-b9bb-086b09825d93" />
-<br />
+<br /><br />
 
 - **Quick-Access "Video Verlauf" / "Watch History" Buttons:** Placed directly in the gallery tab bar and below the video player.
 - **Playlist Progress Badges (`Gesehen (X%)` / `Watched (X%)`):** Marks already-watched entries directly in playlist views with their percentage progress.
