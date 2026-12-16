@@ -1,4 +1,4 @@
-# IU Kaltura Watch History Tracker (Userscript)
+# IU Kaltura Watch History Tracker (Userscript) (Scroll down for German Guide)
 
 A Tampermonkey userscript for the Kaltura video gallery in Moodle (`mycampus-classic.iu.org` / `videogallery.iu.org`) that locally tracks watched videos, resumes playback, groups history by course, displays progress in playlists, and improves player usability.
 
@@ -46,3 +46,50 @@ A Tampermonkey userscript for the Kaltura video gallery in Moodle (`mycampus-cla
 ## Disclaimer
 
 This is an unofficial community script created by students for students and is not affiliated with or endorsed by IU International University of Applied Sciences.
+<br /><br />
+
+# IU Kaltura Video-Verlauf Tracker (Userscript)
+
+Ein Tampermonkey-Userscript für die Kaltura-Videogalerie in Moodle (`mycampus-classic.iu.org` / `videogallery.iu.org`), das angesehene Videos lokal speichert, die Wiedergabe an der letzten Stelle fortsetzt, den Verlauf nach Kursen gruppiert, den Fortschritt in Playlists anzeigt und die Bedienung des Players verbessert.
+
+## Funktionen
+
+- **Automatischer Verlauf (erst ab > 5 Sekunden aktiver Wiedergabe)**
+- **Wiedergabe fortsetzen (Resume Playback):** Springt beim erneuten Öffnen automatisch kurz vor die zuletzt gespeicherte Stelle zurück (Videos kurz vor dem Ende werden ausgenommen, damit abgeschlossene Videos wieder von vorne starten).
+- **Nach Kursen gruppiertes Verlaufs-Modal:**
+  - Gruppiert angesehene Videos nach Kurs in ein- und ausklappbaren Abschnitten.
+  - Zeigt den Playlist-Titel, den Videotitel sowie weitere Infos (Zeitstempel & Fortschritt) an.
+  - Ermöglicht das Löschen einzelner Einträge, ganzer Kursgruppen oder des gesamten Verlaufs und öffnet beim Klick auf einen Eintrag die zugehörige Kursseite in einem neuen Tab.
+  - **DE / EN Sprachumschalter (`Language: DE` / `Language: EN`):** Wechselt die Beschriftungen des Skripts direkt im Verlaufs-Modal zwischen Deutsch und Englisch; die Auswahl wird gespeichert und über Tabs und Frames hinweg synchronisiert.
+
+<img width="486" height="900" alt="Fortschritt-text" src="https://github.com/user-attachments/assets/25f15baa-db0d-4e32-b9bb-086b09825d93" />
+
+- **Schnellzugriff über „Video Verlauf“- / „Watch History“-Buttons:** Direkt in der Galerie-Tab-Leiste sowie unter dem Video-Player platziert.
+- **Fortschritts-Badges in Playlists (`Gesehen (X%)` / `Watched (X%)`):** Kennzeichnet bereits angesehene Einträge direkt in der Playlist-Ansicht mit ihrer Prozentzahl.
+- **Leertasten-Steuerung (`Space`):** Ermöglicht das Starten und Pausieren des Videos über die Leertaste.
+- **Integrierte myCampus-Layout-Anpassungen:** Passt Frame-Höhe, Navigationsabstände und Titelausrichtung direkt im Skript an, damit der Videoplayer mehr Platz auf dem Bildschirm hat, ohne scrollen oder den Vollbildmodus aktivieren zu müssen.
+
+<img width="1010" height="899" alt="Verlauf-text" src="https://github.com/user-attachments/assets/ff9eee9c-85b6-4083-be35-685173163aa7" />
+
+## Installation
+
+1. Installiere die Browser-Erweiterung **Tampermonkey** (für Chrome, Edge, Firefox, Brave usw.) ([https://www.tampermonkey.net/](https://www.tampermonkey.net/))
+2. Klicke auf den Direkt-Installationslink: **[iu-kaltura-verlauf.user.js installieren](https://raw.githubusercontent.com/Daniel-Haug/iu-videogalerie-verlauf/main/iu-kaltura-verlauf.user.js)**
+3. Tampermonkey öffnet automatisch die Installationsansicht – klicke auf **Installieren**.
+4. Lade die Videogalerie neu.
+
+> **Hinweis zu Browser-Einstellungen:** Falls das Skript in eingebetteten Frames (wie der Kaltura-Videogalerie) nicht sofort greift, prüfe in den Erweiterungs- bzw. Tampermonkey-Einstellungen deines Browsers, ob Userscripts / der Entwicklermodus für die entsprechenden Seiten freigegeben sind.
+
+## Datenschutz & Speicherung
+
+- Der gesamte Videoverlauf sowie Fortschrittswerte, Kursgruppierungen, Ein-/Ausklappzustände und Spracheinstellungen werden **ausschließlich lokal in deinem Browser** über den Tampermonkey-Speicher (`GM_setValue` / `GM_getValue`) abgelegt.
+- Es werden keine Daten an externe Server übertragen.
+
+## Hinweise & Grenzen
+
+- Das Skript stützt sich auf die aktuelle DOM-Struktur von Moodle (`mycampus-classic.iu.org`) und der Kaltura-Videogalerie (`videogallery.iu.org`). Änderungen an der Plattform können Anpassungen am Skript erforderlich machen.
+- Updates werden automatisch über Tampermonkey bereitgestellt, sobald eine neue `@version` veröffentlicht wird.
+
+## Haftungsausschluss
+
+Dies ist ein inoffizielles Community-Skript von Studierenden für Studierende und steht in keiner offiziellen Verbindung zur IU Internationale Hochschule.
