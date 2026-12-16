@@ -11,7 +11,7 @@ A Tampermonkey userscript for the Kaltura video gallery in Moodle (`mycampus-cla
   - displays the playlist title, video title and other info
   - supports deleting individual entries, entire course groups, or the full history, and opens the corresponding course page in a new tab on click.
   - **DE / EN Language Toggle (`Language: DE` / `Language: EN`):** Switch the script's UI labels between German and English directly inside the history modal, with your selection saved and synchronized across tabs and frames. 
-
+<br />
   <img width="486" height="900" alt="Fortschritt-text" src="https://github.com/user-attachments/assets/25f15baa-db0d-4e32-b9bb-086b09825d93" />
 
 
