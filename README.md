@@ -1,4 +1,4 @@
-# IU Kaltura Watch History Tracker (Userscript) (Scroll down for German Guide)
+# IU Kaltura Watch History Tracker (Userscript) (Enlish)
 
 A Tampermonkey userscript for the Kaltura video gallery in Moodle (`mycampus-classic.iu.org` / `videogallery.iu.org`) that locally tracks watched videos, resumes playback, groups history by course, displays progress in playlists, and improves player usability.
 
@@ -46,9 +46,11 @@ A Tampermonkey userscript for the Kaltura video gallery in Moodle (`mycampus-cla
 ## Disclaimer
 
 This is an unofficial community script created by students for students and is not affiliated with or endorsed by IU International University of Applied Sciences.
-<br /><br />
+<br />
+<br />
+<br />
 
-# IU Kaltura Video-Verlauf Tracker (Userscript)
+# IU Kaltura Video-Verlauf Tracker (Userscript) (Deutsch)
 
 Ein Tampermonkey-Userscript für die Kaltura-Videogalerie in Moodle (`mycampus-classic.iu.org` / `videogallery.iu.org`), das angesehene Videos lokal speichert, die Wiedergabe an der letzten Stelle fortsetzt, den Verlauf nach Kursen gruppiert, den Fortschritt in Playlists anzeigt und die Bedienung des Players verbessert.
 
@@ -61,16 +63,16 @@ Ein Tampermonkey-Userscript für die Kaltura-Videogalerie in Moodle (`mycampus-c
   - Zeigt den Playlist-Titel, den Videotitel sowie weitere Infos (Zeitstempel & Fortschritt) an.
   - Ermöglicht das Löschen einzelner Einträge, ganzer Kursgruppen oder des gesamten Verlaufs und öffnet beim Klick auf einen Eintrag die zugehörige Kursseite in einem neuen Tab.
   - **DE / EN Sprachumschalter (`Language: DE` / `Language: EN`):** Wechselt die Beschriftungen des Skripts direkt im Verlaufs-Modal zwischen Deutsch und Englisch; die Auswahl wird gespeichert und über Tabs und Frames hinweg synchronisiert.
-
+<br />
 <img width="486" height="900" alt="Fortschritt-text" src="https://github.com/user-attachments/assets/25f15baa-db0d-4e32-b9bb-086b09825d93" />
-
+<br /><br />
 - **Schnellzugriff über „Video Verlauf“- / „Watch History“-Buttons:** Direkt in der Galerie-Tab-Leiste sowie unter dem Video-Player platziert.
 - **Fortschritts-Badges in Playlists (`Gesehen (X%)` / `Watched (X%)`):** Kennzeichnet bereits angesehene Einträge direkt in der Playlist-Ansicht mit ihrer Prozentzahl.
 - **Leertasten-Steuerung (`Space`):** Ermöglicht das Starten und Pausieren des Videos über die Leertaste.
 - **Integrierte myCampus-Layout-Anpassungen:** Passt Frame-Höhe, Navigationsabstände und Titelausrichtung direkt im Skript an, damit der Videoplayer mehr Platz auf dem Bildschirm hat, ohne scrollen oder den Vollbildmodus aktivieren zu müssen.
-
+<br />
 <img width="1010" height="899" alt="Verlauf-text" src="https://github.com/user-attachments/assets/ff9eee9c-85b6-4083-be35-685173163aa7" />
-
+<br />
 ## Installation
 
 1. Installiere die Browser-Erweiterung **Tampermonkey** (für Chrome, Edge, Firefox, Brave usw.) ([https://www.tampermonkey.net/](https://www.tampermonkey.net/))
