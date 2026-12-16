@@ -65,14 +65,14 @@ Ein Tampermonkey-Userscript für die Kaltura-Videogalerie in Moodle (`mycampus-c
   - **DE / EN Sprachumschalter (`Language: DE` / `Language: EN`):** Wechselt die Beschriftungen des Skripts direkt im Verlaufs-Modal zwischen Deutsch und Englisch; die Auswahl wird gespeichert und über Tabs und Frames hinweg synchronisiert.
 <br />
 
-<img width="1010" height="899" alt="Verlauf-text" src="https://github.com/user-attachments/assets/ff9eee9c-85b6-4083-be35-685173163aa7" />
+<img width="1010" height="899" alt="Verlauf-text-DE" src="https://github.com/user-attachments/assets/c279b4f5-5868-42fa-a196-9446ef1920f8" />
 <br /><br />
 - **Schnellzugriff über „Video Verlauf“-Buttons:** Direkt in der Galerie-Tab-Leiste sowie unter dem Video-Player platziert.
 - **Fortschritts-Badges in Playlists (`Gesehen (X%)`):** Kennzeichnet bereits angesehene Einträge direkt in der Playlist-Ansicht mit ihrer Prozentzahl.
 - **Leertasten-Steuerung (`Space`):** Ermöglicht das Starten und Pausieren des Videos über die Leertaste.
 - **Integrierte myCampus-Layout-Anpassungen:** Passt Frame-Höhe, Navigationsabstände und Titelausrichtung direkt im Skript an, damit der Videoplayer mehr Platz auf dem Bildschirm hat, ohne scrollen oder den Vollbildmodus aktivieren zu müssen.
 <br />
-<img width="486" height="900" alt="Fortschritt-text" src="https://github.com/user-attachments/assets/25f15baa-db0d-4e32-b9bb-086b09825d93" />
+<img width="486" height="900" alt="Fortschritt-text-DE" src="https://github.com/user-attachments/assets/58e671b8-f103-40a5-89bf-9e340c096f0e" />
 <br />
 ## Installation
 
