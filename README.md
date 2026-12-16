@@ -12,7 +12,7 @@ A Tampermonkey userscript for the Kaltura video gallery in Moodle (`mycampus-cla
   - supports deleting individual entries, entire course groups, or the full history, and opens the corresponding course page in a new tab on click.
   - **DE / EN Language Toggle (`Language: DE` / `Language: EN`):** Switch the script's UI labels between German and English directly inside the history modal, with your selection saved and synchronized across tabs and frames. 
 <br />
-  <img width="486" height="900" alt="Fortschritt-text" src="https://github.com/user-attachments/assets/25f15baa-db0d-4e32-b9bb-086b09825d93" />
+  <img width="1010" height="899" alt="Verlauf-text" src="https://github.com/user-attachments/assets/ff9eee9c-85b6-4083-be35-685173163aa7" />
 <br /><br />
 
 - **Quick-Access "Video Verlauf" / "Watch History" Buttons:** Placed directly in the gallery tab bar and below the video player.
@@ -20,7 +20,7 @@ A Tampermonkey userscript for the Kaltura video gallery in Moodle (`mycampus-cla
 - **Spacebar Playback Control (`Space`):** Adds play/pause toggling with the spacebar.
 - **Built-in myCampus Layout Tweaks:** Applies the full-height frame, navigation spacing, and title alignment to give the video player more room on the screen without having to scroll or enter full screen mode.
 <br />
-<img width="1010" height="899" alt="Verlauf-text" src="https://github.com/user-attachments/assets/ff9eee9c-85b6-4083-be35-685173163aa7" />
+<img width="486" height="900" alt="Fortschritt-text" src="https://github.com/user-attachments/assets/25f15baa-db0d-4e32-b9bb-086b09825d93" />
 <br />
 
 
@@ -64,14 +64,15 @@ Ein Tampermonkey-Userscript für die Kaltura-Videogalerie in Moodle (`mycampus-c
   - Ermöglicht das Löschen einzelner Einträge, ganzer Kursgruppen oder des gesamten Verlaufs und öffnet beim Klick auf einen Eintrag die zugehörige Kursseite in einem neuen Tab.
   - **DE / EN Sprachumschalter (`Language: DE` / `Language: EN`):** Wechselt die Beschriftungen des Skripts direkt im Verlaufs-Modal zwischen Deutsch und Englisch; die Auswahl wird gespeichert und über Tabs und Frames hinweg synchronisiert.
 <br />
-<img width="486" height="900" alt="Fortschritt-text" src="https://github.com/user-attachments/assets/25f15baa-db0d-4e32-b9bb-086b09825d93" />
+
+<img width="1010" height="899" alt="Verlauf-text" src="https://github.com/user-attachments/assets/ff9eee9c-85b6-4083-be35-685173163aa7" />
 <br /><br />
 - **Schnellzugriff über „Video Verlauf“- / „Watch History“-Buttons:** Direkt in der Galerie-Tab-Leiste sowie unter dem Video-Player platziert.
 - **Fortschritts-Badges in Playlists (`Gesehen (X%)` / `Watched (X%)`):** Kennzeichnet bereits angesehene Einträge direkt in der Playlist-Ansicht mit ihrer Prozentzahl.
 - **Leertasten-Steuerung (`Space`):** Ermöglicht das Starten und Pausieren des Videos über die Leertaste.
 - **Integrierte myCampus-Layout-Anpassungen:** Passt Frame-Höhe, Navigationsabstände und Titelausrichtung direkt im Skript an, damit der Videoplayer mehr Platz auf dem Bildschirm hat, ohne scrollen oder den Vollbildmodus aktivieren zu müssen.
 <br />
-<img width="1010" height="899" alt="Verlauf-text" src="https://github.com/user-attachments/assets/ff9eee9c-85b6-4083-be35-685173163aa7" />
+<img width="486" height="900" alt="Fortschritt-text" src="https://github.com/user-attachments/assets/25f15baa-db0d-4e32-b9bb-086b09825d93" />
 <br />
 ## Installation
 
