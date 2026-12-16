@@ -12,7 +12,8 @@ A Tampermonkey userscript for the Kaltura video gallery in Moodle (`mycampus-cla
   - supports deleting individual entries, entire course groups, or the full history, and opens the corresponding course page in a new tab on click.
   - **DE / EN Language Toggle (`Language: DE` / `Language: EN`):** Switch the script's UI labels between German and English directly inside the history modal, with your selection saved and synchronized across tabs and frames. 
 
-<img width="486" height="900" alt="Fortschritt-text" src="https://github.com/user-attachments/assets/25f15baa-db0d-4e32-b9bb-086b09825d93" />
+  <img width="486" height="900" alt="Fortschritt-text" src="https://github.com/user-attachments/assets/25f15baa-db0d-4e32-b9bb-086b09825d93" />
+
 
 
 - **Quick-Access "Video Verlauf" / "Watch History" Buttons:** Placed directly in the gallery tab bar and below the video player.
@@ -21,6 +22,7 @@ A Tampermonkey userscript for the Kaltura video gallery in Moodle (`mycampus-cla
 - **Built-in myCampus Layout Tweaks:** Applies the full-height frame, navigation spacing, and title alignment to give the video player more room on the screen without having to scroll or enter full screen mode.
 
 <img width="1010" height="899" alt="Verlauf-text" src="https://github.com/user-attachments/assets/ff9eee9c-85b6-4083-be35-685173163aa7" />
+
 
 
 ## Installation
