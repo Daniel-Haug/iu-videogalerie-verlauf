@@ -4,7 +4,7 @@ A Tampermonkey userscript for the Kaltura video gallery in Moodle (`mycampus-cla
 
 ## Features
 
-- **Automatic History (Only After > 5 Seconds of Active Playback):**
+- **Automatic History:** Logs videos only after more than 5 seconds of active playback.
 - **Resume Playback:** Automatically jumps back near your last saved position (excluding videos right near the end so completed ones can start fresh).
 - **Course-Grouped History Modal:**
   - Groups watched videos by course in collapsible sections
