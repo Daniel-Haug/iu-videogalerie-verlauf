@@ -1,4 +1,4 @@
-# IU Kaltura Watch History Tracker (Userscript) (Enlish)
+# IU Kaltura Watch History Tracker (Userscript) (Scroll down for German README info)
 
 A Tampermonkey userscript for the Kaltura video gallery in Moodle (`mycampus-classic.iu.org` / `videogallery.iu.org`) that locally tracks watched videos, resumes playback, groups history by course, displays progress in playlists, and improves player usability.
 
