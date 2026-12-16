@@ -15,8 +15,8 @@ A Tampermonkey userscript for the Kaltura video gallery in Moodle (`mycampus-cla
   <img width="1010" height="899" alt="Verlauf-text" src="https://github.com/user-attachments/assets/ff9eee9c-85b6-4083-be35-685173163aa7" />
 <br /><br />
 
-- **Quick-Access "Video Verlauf" / "Watch History" Buttons:** Placed directly in the gallery tab bar and below the video player.
-- **Playlist Progress Badges (`Gesehen (X%)` / `Watched (X%)`):** Marks already-watched entries directly in playlist views with their percentage progress.
+- **Quick-Access "Watch History" Buttons:** Placed directly in the gallery tab bar and below the video player.
+- **Playlist Progress Badges (`Watched (X%)`):** Marks already-watched entries directly in playlist views with their percentage progress.
 - **Spacebar Playback Control (`Space`):** Adds play/pause toggling with the spacebar.
 - **Built-in myCampus Layout Tweaks:** Applies the full-height frame, navigation spacing, and title alignment to give the video player more room on the screen without having to scroll or enter full screen mode.
 <br />
@@ -67,8 +67,8 @@ Ein Tampermonkey-Userscript für die Kaltura-Videogalerie in Moodle (`mycampus-c
 
 <img width="1010" height="899" alt="Verlauf-text" src="https://github.com/user-attachments/assets/ff9eee9c-85b6-4083-be35-685173163aa7" />
 <br /><br />
-- **Schnellzugriff über „Video Verlauf“- / „Watch History“-Buttons:** Direkt in der Galerie-Tab-Leiste sowie unter dem Video-Player platziert.
-- **Fortschritts-Badges in Playlists (`Gesehen (X%)` / `Watched (X%)`):** Kennzeichnet bereits angesehene Einträge direkt in der Playlist-Ansicht mit ihrer Prozentzahl.
+- **Schnellzugriff über „Video Verlauf“-Buttons:** Direkt in der Galerie-Tab-Leiste sowie unter dem Video-Player platziert.
+- **Fortschritts-Badges in Playlists (`Gesehen (X%)`):** Kennzeichnet bereits angesehene Einträge direkt in der Playlist-Ansicht mit ihrer Prozentzahl.
 - **Leertasten-Steuerung (`Space`):** Ermöglicht das Starten und Pausieren des Videos über die Leertaste.
 - **Integrierte myCampus-Layout-Anpassungen:** Passt Frame-Höhe, Navigationsabstände und Titelausrichtung direkt im Skript an, damit der Videoplayer mehr Platz auf dem Bildschirm hat, ohne scrollen oder den Vollbildmodus aktivieren zu müssen.
 <br />
